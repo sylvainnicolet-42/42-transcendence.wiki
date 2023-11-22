@@ -1,2 +1,2 @@
-# Pages
-* [Documentation](https://github.com/sylvainnicolet-42/42-transcendence/wiki/Documentation)
+# Liens
+* [Board Miro](https://miro.com/app/board/uXjVNMjRz8w=/)
