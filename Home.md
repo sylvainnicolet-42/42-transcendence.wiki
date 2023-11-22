@@ -6,7 +6,7 @@
 5. Travailler sur la branche
 6. Une fois terminé, créé une Pull Request
 7. Se l'assigner, ajouter le.s label.s
-8. Une fois sûr de vous, merger dans main
+8. Une fois sûr.e de vous, merger dans main
 9. Supprimer la branche
 
 # Liens
