@@ -1,7 +1,7 @@
-# Hash Routing
+# Définition
 L'utilisation du Hash Routing est une approche courante pour gérer le routage dans les Single Page Applications (SPAs) sans que le serveur n'ait besoin de connaître toutes les routes. Dans cette méthode, le chemin de l'URL après le caractère # (hash) est utilisé pour gérer le routage côté client.
 
-## Avantages du Hash Routing
+# Avantages
 Simplicité sur le Serveur : Le serveur n'a besoin de servir que index.html et ne s'occupe pas des routes, car le hash n'est pas envoyé au serveur.
 Compatibilité : Le hash routing est bien supporté même par les anciens navigateurs.
 Inconvénients
