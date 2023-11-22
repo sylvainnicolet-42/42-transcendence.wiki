@@ -1,1 +1,2 @@
-Documentation : [Documentation](https://github.com/sylvainnicolet-42/42-transcendence/wiki/Documentation)
+# Pages
+* [Documentation](https://github.com/sylvainnicolet-42/42-transcendence/wiki/Documentation)
